@@ -1,0 +1,625 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		022B8E0E36F86A82D5384D46 /* 06_con_no_roi.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 5C0EF43CBC6166A7C8D408D9 /* 06_con_no_roi.m4a */; };
+		02A7A183F52A27D55E0C9B4B /* 19_da.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 08102779525992C4047FE6A4 /* 19_da.m4a */; };
+		03BBB3EF9F314C255FD349CE /* 13_cho_con_them_mot_chut.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 5CC13E9941F93870C627E5F3 /* 13_cho_con_them_mot_chut.m4a */; };
+		049D5DFEA78535EDE0403884 /* 11_de_con_phu.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 14084DA4818190F32FE69CBD /* 11_de_con_phu.m4a */; };
+		04E3E552DE52A97D537E21FB /* OverlayPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D204FF96FD378D35D46C6AD /* OverlayPanel.swift */; };
+		054D7703EB121978FD16F325 /* PhraseGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = E74D5D0C579AA8F6F4F97662 /* PhraseGroup.swift */; };
+		099FE53889D07C0CA02B2E8A /* 15_con_thuong_ba.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 14AE5A98D895C05577A6AB77 /* 15_con_thuong_ba.m4a */; };
+		11CAC26F6E993F23739D6ED6 /* 22_de_con_lay.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 0C8F18E0207E1E985BC1F61F /* 22_de_con_lay.m4a */; };
+		1ABB134EB1C62326A1B52A6D /* 07_cho_con_xin_mot_chut.m4a in Resources */ = {isa = PBXBuildFile; fileRef = AB54389F09E0073B5A530283 /* 07_cho_con_xin_mot_chut.m4a */; };
+		1B18552327E2B3529B0CE65B /* 01_con_chao_me.m4a in Resources */ = {isa = PBXBuildFile; fileRef = FEF97AFA0BC0A7D779D2A8BC /* 01_con_chao_me.m4a */; };
+		1D3EE0FDE85F20EEB45DA8D6 /* 02_con_chao_ba.m4a in Resources */ = {isa = PBXBuildFile; fileRef = C65FE9B2063A825AAC098C76 /* 02_con_chao_ba.m4a */; };
+		238763137960EE853AD17036 /* SettingsWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3C6E17797B1013F2ED49A52 /* SettingsWindow.swift */; };
+		258BEBED677A5A4A2141A237 /* Phrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4DD763B2EC24FBFF8EF094A /* Phrase.swift */; };
+		276F8F8E7BB66D40A0CFFFE1 /* 10_moi_ba_an_com.m4a in Resources */ = {isa = PBXBuildFile; fileRef = E74FC55CBD6A3C6C5862D7CD /* 10_moi_ba_an_com.m4a */; };
+		2D69B1E8F621F9AF7A5A62FD /* PhraseEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D7686A1A54DEA5ED1CB45EE /* PhraseEditor.swift */; };
+		314A4976EE908B9F22BD1CB1 /* 04_cam_on_ba.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 6FD21C8DA64C139131D455E7 /* 04_cam_on_ba.m4a */; };
+		47F7B76DA50EC2F5F6EFC2E4 /* 21_me_uong_nuoc_khong.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 81B1CB9FB7FA06C323EA5BF7 /* 21_me_uong_nuoc_khong.m4a */; };
+		4D9A60F2E30D97984624563C /* OverlayWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E1ED934F55FFC983E79C82F /* OverlayWindowController.swift */; };
+		51595D566D5B3DC66E02F9FC /* WisprImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74A0F7D13C176C7957973FF3 /* WisprImporter.swift */; };
+		56B5E545B8EE32DEC9B1FFEA /* PhraseGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54FA02C05C35D07F7002006 /* PhraseGridView.swift */; };
+		67E065FBEFF6A6CA799823A8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A53182E5AEFB30CF912FEB25 /* AppDelegate.swift */; };
+		6BA1DD19B325833AE9F6A886 /* 25_hen_gap_lai_me.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 2E375B5C3636C2D394F44070 /* 25_hen_gap_lai_me.m4a */; };
+		6FDF651130393F76A0D2CFD9 /* KeyMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD3F1411F11660DADD821C1C /* KeyMapper.swift */; };
+		70AA9161E05F6C0BFD0F4F55 /* PhrasebookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1672CD0496FDB58F41985793 /* PhrasebookApp.swift */; };
+		74515E02218609C2319B8C15 /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = CEBD96DE145D53D097EA2D06 /* KeyboardShortcuts */; };
+		81C7A3DC379851E1FB1755A5 /* 12_de_con_rua_chen.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 1011952F2F8F3CF2590BAD5D /* 12_de_con_rua_chen.m4a */; };
+		831320AAF8440D4C9D7D44F5 /* 03_cam_on_me.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 28D516500CE784DBDC38BB4F /* 03_cam_on_me.m4a */; };
+		8848879B6C627747F14D24C3 /* BuaComSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F2181C1FE1A35D69D0CAED0 /* BuaComSeed.swift */; };
+		88543D635171B08234E20E87 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B45461A8C9072BB17782191D /* Assets.xcassets */; };
+		8A04C337C6000D16D319C5E8 /* 24_con_dia_roi.m4a in Resources */ = {isa = PBXBuildFile; fileRef = FE35E8CCB414C39DA8E01528 /* 24_con_dia_roi.m4a */; };
+		9B7B645B508597EF8887848A /* 14_con_thuong_me.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 44A3E1BF9FF84936F394CBA8 /* 14_con_thuong_me.m4a */; };
+		9D44A989060B72B33BA59833 /* PhrasePlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 330DC4953E7D469E16553E78 /* PhrasePlayer.swift */; };
+		A2F36A00275AF18E284AEEA7 /* 08_me_an_com_chua.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 562AEC977CA8CFAC39CA4867 /* 08_me_an_com_chua.m4a */; };
+		AD84691AEE7AF89BEA3E2287 /* 17_cho_con_mieng_nua.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 9F1160228FC2CBF878428245 /* 17_cho_con_mieng_nua.m4a */; };
+		B2888552825CD58BDAF42032 /* RingListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57050506AD55D3EABF99FFC8 /* RingListener.swift */; };
+		CC6AE23C05BCF9028D3F3CCB /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC0AC817C54EED24AEB6CE9 /* ImportView.swift */; };
+		D257209AB9C28E93E32EB9EA /* 20_da_khong.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 20DE5B04203E984B90F39841 /* 20_da_khong.m4a */; };
+		D258E241DE97914AC281E2E7 /* PhraseStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0D27F7CA3FB5C6175A189C2 /* PhraseStore.swift */; };
+		DBC19FB74C22BC1605A710EA /* 23_em_be_dang_ngu.m4a in Resources */ = {isa = PBXBuildFile; fileRef = F027316D6F3E1098F3A07E9A /* 23_em_be_dang_ngu.m4a */; };
+		DDC99D7ED9218923FC70A5E8 /* 09_moi_me_an_com.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 8208EFE52B99938A1FAEFF97 /* 09_moi_me_an_com.m4a */; };
+		DDD5C340611B3D7840B12C39 /* 16_me_nau_ngon_qua.m4a in Resources */ = {isa = PBXBuildFile; fileRef = BF5A8969100AB92E52014AA2 /* 16_me_nau_ngon_qua.m4a */; };
+		EF05C8F0BAF2DD678914A8E6 /* PhraseRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CC4868231D599B5A08E6718 /* PhraseRow.swift */; };
+		F196419C3025719A674701AE /* StatusMenuController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 614FBDBC277EF59AE707B56C /* StatusMenuController.swift */; };
+		F21A511F071426F4D2739AC9 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9535260CCBE6FF11F36DD3 /* HotkeyManager.swift */; };
+		F55F6E323D764CB606ED27B9 /* 18_con_xin_loi.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 1F320573346364AD6435526C /* 18_con_xin_loi.m4a */; };
+		F7121B2BA8C3B70546D07470 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 5D493708EBA245690AC456DB /* GRDB */; };
+		FD29836950207624B39555D8 /* 05_ngon_qua.m4a in Resources */ = {isa = PBXBuildFile; fileRef = DC5AE741DD35EFCDA65FC66E /* 05_ngon_qua.m4a */; };
+		FDA1C82D43650951984C10E2 /* TextInserter.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCEA6E7E8F59384B2FB17E7B /* TextInserter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0090A2789AE5BD3EF952EECB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		08102779525992C4047FE6A4 /* 19_da.m4a */ = {isa = PBXFileReference; path = 19_da.m4a; sourceTree = "<group>"; };
+		0C8F18E0207E1E985BC1F61F /* 22_de_con_lay.m4a */ = {isa = PBXFileReference; path = 22_de_con_lay.m4a; sourceTree = "<group>"; };
+		1011952F2F8F3CF2590BAD5D /* 12_de_con_rua_chen.m4a */ = {isa = PBXFileReference; path = 12_de_con_rua_chen.m4a; sourceTree = "<group>"; };
+		14084DA4818190F32FE69CBD /* 11_de_con_phu.m4a */ = {isa = PBXFileReference; path = 11_de_con_phu.m4a; sourceTree = "<group>"; };
+		14AE5A98D895C05577A6AB77 /* 15_con_thuong_ba.m4a */ = {isa = PBXFileReference; path = 15_con_thuong_ba.m4a; sourceTree = "<group>"; };
+		1672CD0496FDB58F41985793 /* PhrasebookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhrasebookApp.swift; sourceTree = "<group>"; };
+		1F320573346364AD6435526C /* 18_con_xin_loi.m4a */ = {isa = PBXFileReference; path = 18_con_xin_loi.m4a; sourceTree = "<group>"; };
+		20DE5B04203E984B90F39841 /* 20_da_khong.m4a */ = {isa = PBXFileReference; path = 20_da_khong.m4a; sourceTree = "<group>"; };
+		2360F6DD113E592C7C7863C9 /* Phrasebook.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Phrasebook.entitlements; sourceTree = "<group>"; };
+		28D516500CE784DBDC38BB4F /* 03_cam_on_me.m4a */ = {isa = PBXFileReference; path = 03_cam_on_me.m4a; sourceTree = "<group>"; };
+		2CC4868231D599B5A08E6718 /* PhraseRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseRow.swift; sourceTree = "<group>"; };
+		2E375B5C3636C2D394F44070 /* 25_hen_gap_lai_me.m4a */ = {isa = PBXFileReference; path = 25_hen_gap_lai_me.m4a; sourceTree = "<group>"; };
+		2F2181C1FE1A35D69D0CAED0 /* BuaComSeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuaComSeed.swift; sourceTree = "<group>"; };
+		330DC4953E7D469E16553E78 /* PhrasePlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhrasePlayer.swift; sourceTree = "<group>"; };
+		44A3E1BF9FF84936F394CBA8 /* 14_con_thuong_me.m4a */ = {isa = PBXFileReference; path = 14_con_thuong_me.m4a; sourceTree = "<group>"; };
+		4D204FF96FD378D35D46C6AD /* OverlayPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayPanel.swift; sourceTree = "<group>"; };
+		4D7686A1A54DEA5ED1CB45EE /* PhraseEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseEditor.swift; sourceTree = "<group>"; };
+		562AEC977CA8CFAC39CA4867 /* 08_me_an_com_chua.m4a */ = {isa = PBXFileReference; path = 08_me_an_com_chua.m4a; sourceTree = "<group>"; };
+		57050506AD55D3EABF99FFC8 /* RingListener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingListener.swift; sourceTree = "<group>"; };
+		5C0EF43CBC6166A7C8D408D9 /* 06_con_no_roi.m4a */ = {isa = PBXFileReference; path = 06_con_no_roi.m4a; sourceTree = "<group>"; };
+		5CC13E9941F93870C627E5F3 /* 13_cho_con_them_mot_chut.m4a */ = {isa = PBXFileReference; path = 13_cho_con_them_mot_chut.m4a; sourceTree = "<group>"; };
+		5D9535260CCBE6FF11F36DD3 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		614FBDBC277EF59AE707B56C /* StatusMenuController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusMenuController.swift; sourceTree = "<group>"; };
+		6FD21C8DA64C139131D455E7 /* 04_cam_on_ba.m4a */ = {isa = PBXFileReference; path = 04_cam_on_ba.m4a; sourceTree = "<group>"; };
+		74A0F7D13C176C7957973FF3 /* WisprImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WisprImporter.swift; sourceTree = "<group>"; };
+		74CC24451112DED40E007BA0 /* Phrasebook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Phrasebook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81B1CB9FB7FA06C323EA5BF7 /* 21_me_uong_nuoc_khong.m4a */ = {isa = PBXFileReference; path = 21_me_uong_nuoc_khong.m4a; sourceTree = "<group>"; };
+		8208EFE52B99938A1FAEFF97 /* 09_moi_me_an_com.m4a */ = {isa = PBXFileReference; path = 09_moi_me_an_com.m4a; sourceTree = "<group>"; };
+		8EC0AC817C54EED24AEB6CE9 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportView.swift; sourceTree = "<group>"; };
+		9E1ED934F55FFC983E79C82F /* OverlayWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindowController.swift; sourceTree = "<group>"; };
+		9F1160228FC2CBF878428245 /* 17_cho_con_mieng_nua.m4a */ = {isa = PBXFileReference; path = 17_cho_con_mieng_nua.m4a; sourceTree = "<group>"; };
+		A53182E5AEFB30CF912FEB25 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AB54389F09E0073B5A530283 /* 07_cho_con_xin_mot_chut.m4a */ = {isa = PBXFileReference; path = 07_cho_con_xin_mot_chut.m4a; sourceTree = "<group>"; };
+		B0D27F7CA3FB5C6175A189C2 /* PhraseStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseStore.swift; sourceTree = "<group>"; };
+		B45461A8C9072BB17782191D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BD3F1411F11660DADD821C1C /* KeyMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyMapper.swift; sourceTree = "<group>"; };
+		BF5A8969100AB92E52014AA2 /* 16_me_nau_ngon_qua.m4a */ = {isa = PBXFileReference; path = 16_me_nau_ngon_qua.m4a; sourceTree = "<group>"; };
+		C65FE9B2063A825AAC098C76 /* 02_con_chao_ba.m4a */ = {isa = PBXFileReference; path = 02_con_chao_ba.m4a; sourceTree = "<group>"; };
+		DC5AE741DD35EFCDA65FC66E /* 05_ngon_qua.m4a */ = {isa = PBXFileReference; path = 05_ngon_qua.m4a; sourceTree = "<group>"; };
+		DCEA6E7E8F59384B2FB17E7B /* TextInserter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextInserter.swift; sourceTree = "<group>"; };
+		E3C6E17797B1013F2ED49A52 /* SettingsWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindow.swift; sourceTree = "<group>"; };
+		E4DD763B2EC24FBFF8EF094A /* Phrase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Phrase.swift; sourceTree = "<group>"; };
+		E54FA02C05C35D07F7002006 /* PhraseGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseGridView.swift; sourceTree = "<group>"; };
+		E74D5D0C579AA8F6F4F97662 /* PhraseGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseGroup.swift; sourceTree = "<group>"; };
+		E74FC55CBD6A3C6C5862D7CD /* 10_moi_ba_an_com.m4a */ = {isa = PBXFileReference; path = 10_moi_ba_an_com.m4a; sourceTree = "<group>"; };
+		F027316D6F3E1098F3A07E9A /* 23_em_be_dang_ngu.m4a */ = {isa = PBXFileReference; path = 23_em_be_dang_ngu.m4a; sourceTree = "<group>"; };
+		FE35E8CCB414C39DA8E01528 /* 24_con_dia_roi.m4a */ = {isa = PBXFileReference; path = 24_con_dia_roi.m4a; sourceTree = "<group>"; };
+		FEF97AFA0BC0A7D779D2A8BC /* 01_con_chao_me.m4a */ = {isa = PBXFileReference; path = 01_con_chao_me.m4a; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8812AED01F97274CBBD78784 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74515E02218609C2319B8C15 /* KeyboardShortcuts in Frameworks */,
+				F7121B2BA8C3B70546D07470 /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0995C10F1B9A029861754807 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				330DC4953E7D469E16553E78 /* PhrasePlayer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		108349E9D42D47D3DEC63C9F /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				8EC0AC817C54EED24AEB6CE9 /* ImportView.swift */,
+				4D7686A1A54DEA5ED1CB45EE /* PhraseEditor.swift */,
+				E3C6E17797B1013F2ED49A52 /* SettingsWindow.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		10B02EC2ABC60CEA5924B27F /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				614FBDBC277EF59AE707B56C /* StatusMenuController.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		1E0599D81F490274E88F2D69 /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				4D204FF96FD378D35D46C6AD /* OverlayPanel.swift */,
+				9E1ED934F55FFC983E79C82F /* OverlayWindowController.swift */,
+				E54FA02C05C35D07F7002006 /* PhraseGridView.swift */,
+				2CC4868231D599B5A08E6718 /* PhraseRow.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		401AE1FFADA3C0EFF600DA67 /* Input */ = {
+			isa = PBXGroup;
+			children = (
+				5D9535260CCBE6FF11F36DD3 /* HotkeyManager.swift */,
+				BD3F1411F11660DADD821C1C /* KeyMapper.swift */,
+				57050506AD55D3EABF99FFC8 /* RingListener.swift */,
+			);
+			path = Input;
+			sourceTree = "<group>";
+		};
+		725D2EE1F495CCABE92D1364 = {
+			isa = PBXGroup;
+			children = (
+				B080F88420AE9EB20692349F /* Phrasebook */,
+				9536205F13A53B9AFCC5C47E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8AD718A341F28AC41994854B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A1D84FF079D184DE552CB9F6 /* BuaComAudio */,
+				B45461A8C9072BB17782191D /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9536205F13A53B9AFCC5C47E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				74CC24451112DED40E007BA0 /* Phrasebook.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1D84FF079D184DE552CB9F6 /* BuaComAudio */ = {
+			isa = PBXGroup;
+			children = (
+				FEF97AFA0BC0A7D779D2A8BC /* 01_con_chao_me.m4a */,
+				C65FE9B2063A825AAC098C76 /* 02_con_chao_ba.m4a */,
+				28D516500CE784DBDC38BB4F /* 03_cam_on_me.m4a */,
+				6FD21C8DA64C139131D455E7 /* 04_cam_on_ba.m4a */,
+				DC5AE741DD35EFCDA65FC66E /* 05_ngon_qua.m4a */,
+				5C0EF43CBC6166A7C8D408D9 /* 06_con_no_roi.m4a */,
+				AB54389F09E0073B5A530283 /* 07_cho_con_xin_mot_chut.m4a */,
+				562AEC977CA8CFAC39CA4867 /* 08_me_an_com_chua.m4a */,
+				8208EFE52B99938A1FAEFF97 /* 09_moi_me_an_com.m4a */,
+				E74FC55CBD6A3C6C5862D7CD /* 10_moi_ba_an_com.m4a */,
+				14084DA4818190F32FE69CBD /* 11_de_con_phu.m4a */,
+				1011952F2F8F3CF2590BAD5D /* 12_de_con_rua_chen.m4a */,
+				5CC13E9941F93870C627E5F3 /* 13_cho_con_them_mot_chut.m4a */,
+				44A3E1BF9FF84936F394CBA8 /* 14_con_thuong_me.m4a */,
+				14AE5A98D895C05577A6AB77 /* 15_con_thuong_ba.m4a */,
+				BF5A8969100AB92E52014AA2 /* 16_me_nau_ngon_qua.m4a */,
+				9F1160228FC2CBF878428245 /* 17_cho_con_mieng_nua.m4a */,
+				1F320573346364AD6435526C /* 18_con_xin_loi.m4a */,
+				08102779525992C4047FE6A4 /* 19_da.m4a */,
+				20DE5B04203E984B90F39841 /* 20_da_khong.m4a */,
+				81B1CB9FB7FA06C323EA5BF7 /* 21_me_uong_nuoc_khong.m4a */,
+				0C8F18E0207E1E985BC1F61F /* 22_de_con_lay.m4a */,
+				F027316D6F3E1098F3A07E9A /* 23_em_be_dang_ngu.m4a */,
+				FE35E8CCB414C39DA8E01528 /* 24_con_dia_roi.m4a */,
+				2E375B5C3636C2D394F44070 /* 25_hen_gap_lai_me.m4a */,
+			);
+			path = BuaComAudio;
+			sourceTree = "<group>";
+		};
+		B080F88420AE9EB20692349F /* Phrasebook */ = {
+			isa = PBXGroup;
+			children = (
+				0995C10F1B9A029861754807 /* Audio */,
+				401AE1FFADA3C0EFF600DA67 /* Input */,
+				C73BE9D60BEF1BB7A6CA9205 /* Insertion */,
+				10B02EC2ABC60CEA5924B27F /* MenuBar */,
+				1E0599D81F490274E88F2D69 /* Overlay */,
+				FAA7C6C8D40BB7E460AC4562 /* Phrases */,
+				8AD718A341F28AC41994854B /* Resources */,
+				108349E9D42D47D3DEC63C9F /* Settings */,
+				A53182E5AEFB30CF912FEB25 /* AppDelegate.swift */,
+				0090A2789AE5BD3EF952EECB /* Info.plist */,
+				2360F6DD113E592C7C7863C9 /* Phrasebook.entitlements */,
+				1672CD0496FDB58F41985793 /* PhrasebookApp.swift */,
+			);
+			path = Phrasebook;
+			sourceTree = "<group>";
+		};
+		C73BE9D60BEF1BB7A6CA9205 /* Insertion */ = {
+			isa = PBXGroup;
+			children = (
+				DCEA6E7E8F59384B2FB17E7B /* TextInserter.swift */,
+			);
+			path = Insertion;
+			sourceTree = "<group>";
+		};
+		FAA7C6C8D40BB7E460AC4562 /* Phrases */ = {
+			isa = PBXGroup;
+			children = (
+				2F2181C1FE1A35D69D0CAED0 /* BuaComSeed.swift */,
+				E4DD763B2EC24FBFF8EF094A /* Phrase.swift */,
+				E74D5D0C579AA8F6F4F97662 /* PhraseGroup.swift */,
+				B0D27F7CA3FB5C6175A189C2 /* PhraseStore.swift */,
+				74A0F7D13C176C7957973FF3 /* WisprImporter.swift */,
+			);
+			path = Phrases;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		07D36F68A7CF431A4B80C34E /* Phrasebook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 02347B93077BAF7E85FD2FDE /* Build configuration list for PBXNativeTarget "Phrasebook" */;
+			buildPhases = (
+				E473A8F1217D6EE300776D8C /* Sources */,
+				C9B0B20B3F4BFBE8CE616364 /* Resources */,
+				8812AED01F97274CBBD78784 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Phrasebook;
+			packageProductDependencies = (
+				CEBD96DE145D53D097EA2D06 /* KeyboardShortcuts */,
+				5D493708EBA245690AC456DB /* GRDB */,
+			);
+			productName = Phrasebook;
+			productReference = 74CC24451112DED40E007BA0 /* Phrasebook.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		630BFE46046C323A2F10E273 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					07D36F68A7CF431A4B80C34E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C45A74176B086964BA9121D6 /* Build configuration list for PBXProject "Phrasebook" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 725D2EE1F495CCABE92D1364;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				00BD25B336A3E2EC90426D4B /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+				A2F8741092E6A2BD1B84B910 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9536205F13A53B9AFCC5C47E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				07D36F68A7CF431A4B80C34E /* Phrasebook */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C9B0B20B3F4BFBE8CE616364 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B18552327E2B3529B0CE65B /* 01_con_chao_me.m4a in Resources */,
+				1D3EE0FDE85F20EEB45DA8D6 /* 02_con_chao_ba.m4a in Resources */,
+				831320AAF8440D4C9D7D44F5 /* 03_cam_on_me.m4a in Resources */,
+				314A4976EE908B9F22BD1CB1 /* 04_cam_on_ba.m4a in Resources */,
+				FD29836950207624B39555D8 /* 05_ngon_qua.m4a in Resources */,
+				022B8E0E36F86A82D5384D46 /* 06_con_no_roi.m4a in Resources */,
+				1ABB134EB1C62326A1B52A6D /* 07_cho_con_xin_mot_chut.m4a in Resources */,
+				A2F36A00275AF18E284AEEA7 /* 08_me_an_com_chua.m4a in Resources */,
+				DDC99D7ED9218923FC70A5E8 /* 09_moi_me_an_com.m4a in Resources */,
+				276F8F8E7BB66D40A0CFFFE1 /* 10_moi_ba_an_com.m4a in Resources */,
+				049D5DFEA78535EDE0403884 /* 11_de_con_phu.m4a in Resources */,
+				81C7A3DC379851E1FB1755A5 /* 12_de_con_rua_chen.m4a in Resources */,
+				03BBB3EF9F314C255FD349CE /* 13_cho_con_them_mot_chut.m4a in Resources */,
+				9B7B645B508597EF8887848A /* 14_con_thuong_me.m4a in Resources */,
+				099FE53889D07C0CA02B2E8A /* 15_con_thuong_ba.m4a in Resources */,
+				DDD5C340611B3D7840B12C39 /* 16_me_nau_ngon_qua.m4a in Resources */,
+				AD84691AEE7AF89BEA3E2287 /* 17_cho_con_mieng_nua.m4a in Resources */,
+				F55F6E323D764CB606ED27B9 /* 18_con_xin_loi.m4a in Resources */,
+				02A7A183F52A27D55E0C9B4B /* 19_da.m4a in Resources */,
+				D257209AB9C28E93E32EB9EA /* 20_da_khong.m4a in Resources */,
+				47F7B76DA50EC2F5F6EFC2E4 /* 21_me_uong_nuoc_khong.m4a in Resources */,
+				11CAC26F6E993F23739D6ED6 /* 22_de_con_lay.m4a in Resources */,
+				DBC19FB74C22BC1605A710EA /* 23_em_be_dang_ngu.m4a in Resources */,
+				8A04C337C6000D16D319C5E8 /* 24_con_dia_roi.m4a in Resources */,
+				6BA1DD19B325833AE9F6A886 /* 25_hen_gap_lai_me.m4a in Resources */,
+				88543D635171B08234E20E87 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E473A8F1217D6EE300776D8C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67E065FBEFF6A6CA799823A8 /* AppDelegate.swift in Sources */,
+				8848879B6C627747F14D24C3 /* BuaComSeed.swift in Sources */,
+				F21A511F071426F4D2739AC9 /* HotkeyManager.swift in Sources */,
+				CC6AE23C05BCF9028D3F3CCB /* ImportView.swift in Sources */,
+				6FDF651130393F76A0D2CFD9 /* KeyMapper.swift in Sources */,
+				04E3E552DE52A97D537E21FB /* OverlayPanel.swift in Sources */,
+				4D9A60F2E30D97984624563C /* OverlayWindowController.swift in Sources */,
+				258BEBED677A5A4A2141A237 /* Phrase.swift in Sources */,
+				2D69B1E8F621F9AF7A5A62FD /* PhraseEditor.swift in Sources */,
+				56B5E545B8EE32DEC9B1FFEA /* PhraseGridView.swift in Sources */,
+				054D7703EB121978FD16F325 /* PhraseGroup.swift in Sources */,
+				9D44A989060B72B33BA59833 /* PhrasePlayer.swift in Sources */,
+				EF05C8F0BAF2DD678914A8E6 /* PhraseRow.swift in Sources */,
+				D258E241DE97914AC281E2E7 /* PhraseStore.swift in Sources */,
+				70AA9161E05F6C0BFD0F4F55 /* PhrasebookApp.swift in Sources */,
+				B2888552825CD58BDAF42032 /* RingListener.swift in Sources */,
+				238763137960EE853AD17036 /* SettingsWindow.swift in Sources */,
+				F196419C3025719A674701AE /* StatusMenuController.swift in Sources */,
+				FDA1C82D43650951984C10E2 /* TextInserter.swift in Sources */,
+				51595D566D5B3DC66E02F9FC /* WisprImporter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2588E72D44C432C590A391CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Phrasebook/Phrasebook.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Phrasebook/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.th3quietloop.Phrasebook;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8207FF9F8CF9BCC250F99B4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = Phrasebook;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		8BF3476501E51942698F1985 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = Phrasebook;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B3958B5345C4B58B3747BA60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Phrasebook/Phrasebook.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Phrasebook/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.th3quietloop.Phrasebook;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		02347B93077BAF7E85FD2FDE /* Build configuration list for PBXNativeTarget "Phrasebook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3958B5345C4B58B3747BA60 /* Debug */,
+				2588E72D44C432C590A391CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C45A74176B086964BA9121D6 /* Build configuration list for PBXProject "Phrasebook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8BF3476501E51942698F1985 /* Debug */,
+				8207FF9F8CF9BCC250F99B4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		00BD25B336A3E2EC90426D4B /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.29.0;
+			};
+		};
+		A2F8741092E6A2BD1B84B910 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.2.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5D493708EBA245690AC456DB /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 00BD25B336A3E2EC90426D4B /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		CEBD96DE145D53D097EA2D06 /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A2F8741092E6A2BD1B84B910 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 630BFE46046C323A2F10E273 /* Project object */;
+}
